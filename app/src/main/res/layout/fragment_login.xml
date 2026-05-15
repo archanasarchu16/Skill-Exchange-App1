@@ -19,7 +19,7 @@
                 android:id="@+id/ivLogo"
                 android:layout_width="80dp"
                 android:layout_height="80dp"
-                android:src="@android:drawable/ic_menu_share"
+                android:src="@drawable/ic_app_logo"
                 app:tint="@color/primary"
                 app:layout_constraintTop_toTopOf="parent"
                 app:layout_constraintStart_toStartOf="parent"
